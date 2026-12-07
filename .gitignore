@@ -1,0 +1,9 @@
+# Terraform - never commit state, plans or real variable values
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+tfplan
+*.tfplan
+crash.log
